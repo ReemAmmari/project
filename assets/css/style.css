@@ -100,8 +100,6 @@ html {
 
 /* here */
 
-/*Home style */
-
 .hero {
   min-height: 90vh;
   display: flex;
@@ -109,19 +107,9 @@ html {
   justify-content: center; /* توسيط عمودي */
   align-items: center;     /* توسيط أفقي */
   text-align: center;
-  gap: 50px;
-  padding: 80px 20px;
+  gap: 20px;
+  padding: 50px 20px;
 }
-
-
-/* .hero {
-  padding: 80px 15px;
-  text-align: center;
-  gap: 50px;
-  align-items: center;
-  align-items: center;
-
-} */
 
 .hero-content{
   gap: 200px;
@@ -129,20 +117,13 @@ html {
 
 }
 .hero-content h1{
-  font-size: 6rem;
+  font-size: 5rem;
   margin-bottom: 40px;
   background: linear-gradient(135deg,var(--primary),var(--secondary));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-
-@keyframes display-text{
-    25%,100%
-    {
-      display:none;
-    }
-}
 
 .hero-content p { 
   color: var(--text-muted); 
@@ -170,10 +151,9 @@ html {
   display: inline-block;
   align-items: center;
   margin-top: 30px;
-  /* display: flex; */
-  /* gap: 20%; */
 
 }
+
 .social{
   margin: 0 10px;
   font-size: 20px;
@@ -187,37 +167,35 @@ html {
   transform: scale(1.30);
 }
 
- .btomsoci {
+.social {
   margin-top: 25px;
 }
 
-.btomsoci a {
+.social a {
   margin: 0 10px;
   font-size: 20px;
-  display: inline-block;
+  display: inline-flex;
+  padding:.6rem;
+  text-decoration: none;
+  border:.1rem solid var(--secondary);
+  border-radius:50%;
   color: var(--primary);
   transition: var(--transition);
 
 }
 
-.btomsoci a:hover {
-  color: var(--secondary);
-  /* transform: translateY(-6px); */
-  transform: scale(1.30);
-}
-
 /* img */
 .home-img{
-    display: flex;
-    margin-right: 4rem;
+  display: flex;
+  margin-right: 4rem;
   justify-content: center; /* أفقي */
   align-items: center;  
 
 }
 .home-img .img-box{
     position: relative;
-    width: 32vw;
-    height: 32vw;
+    width: 30vw;
+    height: 30vw;
     padding: 0.5rem;
     border-radius: 50%;
     display: flex;
@@ -280,6 +258,11 @@ html {
   color: var(--primary);
   animation: float 1.5s ease-in-out infinite;
 
+}
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
 }
 
 .section {
@@ -362,21 +345,24 @@ html {
   min-height: 140px;
 }
 
-.social {
+
+
+ .btomsoci {
   margin-top: 25px;
 }
 
-.social a {
+.btomsoci a {
   margin: 0 10px;
   font-size: 20px;
-  display: inline-flex;
-  padding:.6rem;
-  text-decoration: none;
-  border:.1rem solid var(--secondary);
-  border-radius:50%;
+  display: inline-block;
   color: var(--primary);
   transition: var(--transition);
 
+}
+
+.btomsoci a:hover {
+  color: var(--secondary);
+  transform: scale(1.30);
 }
 
 
@@ -386,11 +372,7 @@ html {
   text-align: center;
   color: var(--text-muted);
 }
-@keyframes float {
-  0% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
-  100% { transform: translateY(0); }
-}
+
 @media (max-width: 768px) {
   .nav-links {
     display: none;
@@ -407,14 +389,19 @@ html {
   .grid {
     width: 90%;
   }
+   .navbar {
+    justify-content: flex-start;
+    direction: ltr;
+    
+  }
 }
 
 .theme-toggle {
   position: fixed;
   bottom: 25px;
   left: 25px;
-  width: 52px;
-  height: 52px;
+  width: 45px;
+  height: 45px;
   border-radius: 50%;
   border: none;
   background: linear-gradient(135deg,var(--primary),var(--secondary));
@@ -423,70 +410,3 @@ html {
   cursor: pointer;
   box-shadow: var(--shadow);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* 
-.hero-content h2 span{
-    position: relative;
-    display: inline-block;
-    color: transparent;
-    -webkit-text-stroke: .06rem var(--secondary);
-    line-height: 1.2;
-    direction: rtl;
-}
-
-.hero-content h2 span::before{
-    content: attr(data-text);
-    position: absolute;
-    inset: 0;
-    color: var(--secondary);
-    white-space: nowrap;
-    direction: rtl;
-
-    clip-path: inset(0 0 0 100%);
-    animation: fill-text 4s linear infinite;
-    border-left: .15rem solid var(--secondary);
-}
-@keyframes fill-text{
-    0%,10%   { clip-path: inset(0 0 0 100%); }
-    70%,90%  { clip-path: inset(0 0 0 0); }
-    100%     { clip-path: inset(0 0 0 100%); }
-} */
