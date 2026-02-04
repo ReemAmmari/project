@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Reem Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<button class="theme-toggle" onclick="toggleTheme()">
+  <i class="fa-solid fa-moon"></i>
+</button>
+<!-- Header -->
+<header class="header">
+  <div class="navbar">
+    <nav class="nav-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">من أنا</a>
+      <a href="#skills">المهارات</a>
+      <a href="#services">الخدمات</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <h2 class="logo"><i class="fa-solid fa-code"></i> Reem</h2>
+  </div>
+</header>
+
+ <section class="hero" id="home">
+  <div class="hero-content">
+        <h1>مرحباً 👋 أنا ريم</h1>
+    <p>
+      مصممة ومطورة واجهات ويب  
+      أصمم مواقع جذابة، عصرية وسهلة الاستخدام
+    </p>
+
+    <!-- <h1>ريم العماري</h1>
+     <h2>أنا 
+                <span style="--i:4;" data-text="مصممة ومطورة مواقع">مصممة ومطورة مواقع</span>
+                <span style="--i:3;" data-text="أصمم مواقع جذابة، عصرية وسهلة الاستخدام">أصمم مواقع جذابة، عصرية وسهلة الاستخدام</span>
+                <span style="--i:2;" data-text="مصممة جرافيك">مصممة جرافيك</span>
+                <span style="--i:1;" data-text="مترجمة">مترجمة</span>
+            </h2> -->
+
+            <div class="btn-soc"> 
+              <!-- <div class="btn"> -->
+                <a href="assets/cv/CV-ReemAL-Ammari.pdf" class="btn" download>تحميل السيرة الذاتية </a>
+              <!-- </div>   -->
+    <div class="social">
+    <a href="https://www.facebook.com/share/189VBcrk2b/?mibextid=wwXIfr"><i class="bx bxl-facebook"></i></a>
+    <a href="https://www.instagram.com/reemalamarii?igsh=ZWV6YnJ6azQzcHVw&utm_source=qr"><i class="bx bxl-instagram"></i></a>
+    <a href="https://wa.me/967737122295"><i class="bx bxl-whatsapp"></i></a>
+  </div> 
+            </div>
+ </div>
+  <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="assets/image/profile.jpg" alt="logo">
+                </div>  
+
+            </div>
+  </div>
+</section>
+
+
+<!-- Section-About -->
+<section class="section" id="about">
+  <h2 class="section-title">من أنا</h2>
+  <p class="about-text">
+    أنا ريم، مصممة ومطورة واجهات ويب، شغوفة بإنشاء تجارب مستخدم
+    احترافية تجمع بين الجمال وسهولة الاستخدام وأسعى دائماً
+    لتطوير مهاراتي ومواكبة أحدث التقنيات. 
+  </p>
+     <div class="about-icons">
+      <i class="fa-brands fa-html5"></i>
+      <i class="fa-brands fa-css3-alt"></i>
+      <i class="fa-brands fa-js"></i>
+    </div>
+</section>
+
+<section class="section" id="skills">
+  <h2 class="section-title">المهارات</h2>
+  <div class="grid">
+    <div class="card">HTML  <i class="fa-brands fa-html5"></i></div>
+    <div class="card">CSS  <i class="fa-brands fa-css3-alt"></i> </div>
+    <div class="card">JavaScript <i class="fa-brands fa-js"></i></div>
+    <div class="card">Responsive Design <i class="fa-solid fa-mobile-screen"></i></div>
+    <div class="card">Adobe Tools <i class="fa-brands fa-adobe"></i></div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <h2 class="section-title">الخدمات</h2>
+  <div class="grid">
+    <div class="card">
+      <i class="fa-solid fa-code"></i>
+      <h3>تصميم مواقع ويب</h3>
+      <p>مواقع عصرية متجاوبة</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-pen-nib"></i>
+      <h3>تصميم جرافيك</h3>
+      <p>شعارات وبوسترات احترافية</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-language"></i>
+      <h3>ترجمة</h3>
+      <p>ترجمة دقيقة وواضحة باحترافية</p>
+      
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2 class="section-title">يسعدنا تواصلك</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="اسمك" required>
+    <input type="email" placeholder="بريدك الإلكتروني" required>
+    <textarea placeholder="رسالتك"></textarea>
+    <button type="submit" class="btn">ارسال</button>
+  </form>
+
+  <div class="btomsoci">
+    <a href="https://www.facebook.com/share/189VBcrk2b/?mibextid=wwXIfr"><i class="bx bxl-facebook"></i></a>
+    <a href="https://www.instagram.com/reemalamarii?igsh=ZWV6YnJ6azQzcHVw&utm_source=qr"><i class="bx bxl-instagram"></i></a>
+    <a href="https://wa.me/967737122295"><i class="bx bxl-whatsapp"></i></a>
+  </div>
+</section>
+
+<footer class="footer">
+  © 2026 جميع الحقوق محفوظة | Reem Alammari
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
